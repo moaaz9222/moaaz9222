@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="170" viewBox="0 0 580 170" fill="none">
+  <rect x="1" y="1" width="578" height="168" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Repo Icon -->
+  <path d="M22 25.5C22 24.12 23.12 23 24.5 23H35.5C36.05 23 36.5 23.45 36.5 24V38C36.5 38.55 36.05 39 35.5 39H24.5C23.12 39 22 37.88 22 36.5V25.5ZM24.5 24.5C23.95 24.5 23.5 24.95 23.5 25.5V35.2C23.81 35.07 24.15 35 24.5 35H35V24.5H24.5ZM24.5 36.5C23.95 36.5 23.5 36.95 23.5 37.5C23.5 37.5 23.95 37.5 24.5 37.5H35V36.5H24.5Z" fill="#8B949E"/>
+
+  <!-- Title & Release Pill -->
+  <text x="45" y="36" fill="#58A6FF" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="18" font-weight="700">PharmaFlow</text>
+  <rect x="160" y="20" width="61" height="21" rx="10.5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <text x="190.6" y="34" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">v1.0.0</text>
+
+  <!-- CI Passing Pill -->
+  <rect x="466" y="19" width="94" height="22" rx="11" fill="#0F2417" stroke="#238636" stroke-width="1"/>
+  <circle cx="479" cy="30" r="3.5" fill="#3FB950"/>
+  <text x="489" y="34" fill="#3FB950" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="600">CI Passing</text>
+
+  <!-- 2-line Summary -->
+  <text x="22" y="72" fill="#E6EDF3" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="400">Deterministic 4-agent supply-chain orchestrator</text>
+  <text x="22" y="94" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="400">(Ops → Risk → Audit → Report) with PubMed/FAISS RAG.</text>
+
+  <!-- Divider -->
+  <line x1="22" y1="115" x2="558" y2="115" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Language Dot & Stack Tags -->
+  <circle cx="28" cy="139" r="5" fill="#3572A5"/>
+  <text x="39" y="143" fill="#8B949E" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="500">Python</text>
+
+  <rect x="245" y="128" width="92" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/><text x="291.0" y="143" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="500">Multi-Agent</text>
+  <rect x="344" y="128" width="79" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/><text x="383.5" y="143" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="500">FAISS RAG</text>
+  <rect x="430" y="128" width="65" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/><text x="462.5" y="143" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="500">FastAPI</text>
+  <rect x="502" y="128" width="58" height="22" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/><text x="531.0" y="143" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11" font-weight="500">Docker</text>
+</svg>
